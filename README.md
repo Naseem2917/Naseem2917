@@ -150,7 +150,6 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Naseem_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naseem2917/)
   [![GitHub](https://img.shields.io/badge/GitHub-Naseem2917-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Naseem2917)
   [![Email](https://img.shields.io/badge/Email-khannaseem1704%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khannaseem1704@gmail.com)
-  [![Phone](https://img.shields.io/badge/Phone-+91_8169045425-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+918169045425)
 
   <br />
   <sub>Designed & Engineered with ❤️ by <b>Naseem Khan</b> • 100% Original Code</sub>
