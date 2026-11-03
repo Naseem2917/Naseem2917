@@ -1,45 +1,41 @@
 import React from 'react';
-import { CursorGlow } from './components/effects/CursorGlow';
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/hero/Hero';
 import { About } from './components/about/About';
-import { TechStack } from './components/skills/TechStack';
 import { Projects } from './components/projects/Projects';
+import { TechStack } from './components/skills/TechStack';
 import { ExperienceTimeline } from './components/experience/ExperienceTimeline';
 import { Contact } from './components/contact/Contact';
 import { Footer } from './components/layout/Footer';
 
 export const App: React.FC = () => {
   return (
-    <div className="relative min-h-screen bg-background text-slate-100 selection:bg-primary/30 selection:text-primary">
-      {/* 1. Feature 1: Mouse Pointer Highlight & Spotlight Glow */}
-      <CursorGlow />
-
-      {/* 2. Glassmorphic Navigation */}
+    <div className="relative min-h-screen bg-[#fcfcfd] text-slate-900 selection:bg-slate-900 selection:text-white antialiased font-sans">
+      {/* 1. Fixed Architectural Navigation Bar */}
       <Navbar />
 
-      {/* 3. Main Sections */}
+      {/* 2. Main Content Sections */}
       <main className="relative z-10">
-        {/* Hero Section with Feature 2: 3D Interactive Model */}
+        {/* Editorial Hero Section */}
         <Hero />
 
-        {/* About Section */}
+        {/* Academic Foundation & Background */}
         <About />
 
-        {/* Tech Stack with Feature 3: Interactive Gravity Physics Balls Playground */}
-        <TechStack />
-
-        {/* Featured Projects Showcase */}
+        {/* Verified Software Engineering Projects (PromptWise, DigitalPause, AI Code Typer, etc.) */}
         <Projects />
 
-        {/* Education & Leadership Timeline */}
+        {/* Technical Stack with Preserved 3D Physics Balls Simulation */}
+        <TechStack />
+
+        {/* Academic Track & Hackathon Leadership Timeline */}
         <ExperienceTimeline />
 
-        {/* Contact & Direct Dispatch */}
+        {/* Direct Contact Hub & Resume Access */}
         <Contact />
       </main>
 
-      {/* 4. Footer */}
+      {/* 3. Clean Editorial Footer */}
       <Footer />
     </div>
   );

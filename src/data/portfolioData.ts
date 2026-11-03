@@ -3,121 +3,212 @@ import { PortfolioData } from '../types';
 export const portfolioData: PortfolioData = {
   personal: {
     name: "Naseem Khan",
-    title: "Full-Stack Developer & Software Engineer",
-    tagline: "Building high-performance web applications with modern frontend architectures, scalable cloud backends, and intelligent AI integrations.",
+    title: "Software Developer — Full-Stack & Android",
+    tagline: "Third-year B.Sc. IT student (9.06 CGPA) engineering modern full-stack web applications, Android digital utilities, and serverless AI integrations.",
     email: "khannaseem1704@gmail.com",
     phone: "+91 8169045425",
     location: "Mumbai, Maharashtra, India",
     github: "https://github.com/Naseem2917",
-    linkedin: "https://www.linkedin.com/in/naseem2917/"
+    linkedin: "https://www.linkedin.com/in/naseem2917/",
+    resumeUrl: "https://drive.google.com/file/d/1nDaDBwEuLU5rlmD3ic33f6I3-ZTyfHNr/view?usp=sharing",
+    areasOfInterest: [
+      "Software Development",
+      "Web Technologies",
+      "Android Development",
+      "Computer Networks",
+      "Cybersecurity",
+      "IT Infrastructure"
+    ]
   },
   about: {
-    summary: "B.Sc. IT student currently pursuing Semester 5 at GES Shri Bhausaheb Vartak College (University of Mumbai). Achieved 9.27 SGPA in Semester 4 with a 9.06 Cumulative CGPA (Grade O). Experienced in building production-ready full-stack web applications using React, TypeScript, Firebase, and cutting-edge developer tools. Passionate about software engineering, leading student development teams in competitive hackathons, and organizing technical festivals.",
-    highlights: [
-      "9.06 Cumulative CGPA (Grade O) in B.Sc. IT (Univ. of Mumbai)",
-      "Hackathon Team Leader (Led 3-member team building real-time AI full-stack web app)",
-      "Lead Technical Organizer for 'Tech Today' Annual College Tech Festival"
+    summary: "Third-year Bachelor of Science in Information Technology student at University of Mumbai (GES Shri Bhausaheb Vartak College) with a 9.06 CGPA (Grade O) and 9.27 SGPA in Semester 4. Strong academic foundation in Data Structures, Operating Systems, Computer Networks, and DBMS, complemented by hands-on development in React, TypeScript, Cloudflare Workers, Firebase, and native Android (Kotlin & Jetpack Compose). Experienced in hackathon team leadership and collegiate tech festival administration.",
+    academicHighlights: [
+      "9.06 Cumulative CGPA (Grade O) | Semester 4 SGPA: 9.27 / 10",
+      "Expected Graduation: 2027 • University of Mumbai",
+      "Core Coursework: Computer Networks, DBMS & SQL, Operating Systems, Software Engineering, DSA, Java, Python"
+    ],
+    strengths: [
+      "Hackathon Team Leadership (3-member team lead in competitive collegiate hackathons)",
+      "Technical Coordination (Tech Today annual college festival IT Quiz Co-coordinator)",
+      "Systems & Edge Architecture (Serverless Cloudflare Workers, PWA, 100% Offline Android Systems)"
     ]
   },
   skills: {
     frontend: [
-      "React 18/19",
+      "React 18 / 19",
       "TypeScript",
       "JavaScript (ES6+)",
       "Tailwind CSS",
       "Vite",
       "HTML5 / CSS3",
+      "PWA & Workbox",
       "Three.js / WebGL",
-      "Recharts",
-      "RESTful APIs",
-      "Responsive UI/UX"
+      "Recharts"
+    ],
+    mobile_and_systems: [
+      "Kotlin 2.0",
+      "Jetpack Compose",
+      "Material Design 3",
+      "Android AccessibilityService",
+      "UsageStats API",
+      "StateFlow & Coroutines",
+      "Android Studio"
     ],
     backend_and_cloud: [
-      "Firebase",
-      "Cloud Firestore",
-      "Firebase Authentication",
-      "Google Gemini API",
       "Cloudflare Workers",
+      "Firebase Auth & Firestore",
+      "Google Gemini API",
       "Node.js",
       "MySQL / SQL",
-      "Real-time Data Architecture"
+      "MongoDB",
+      "RESTful APIs"
     ],
     core_academics: [
       "Data Structures & Algorithms",
-      "Java",
+      "Computer Networks",
+      "Operating Systems",
+      "Database Management Systems",
+      "Object Oriented Programming",
+      "Core Java",
       "Python",
-      "C / C++",
-      "Database Management Systems (DBMS)",
-      "Software Engineering",
-      "Object Oriented Programming (OOP)"
+      "C & C++"
     ],
     tools: [
       "Git & GitHub",
-      "VS Code",
+      "VS Code & Visual Studio",
       "Postman",
-      "Cloudflare",
+      "Android Studio",
       "Firebase Console",
-      "npm / Vite"
+      "Wrangler (Cloudflare)"
     ]
   },
   projects: [
     {
+      id: "promptwise",
+      title: "PromptWise",
+      subtitle: "AI Literacy & Prompt Engineering Workbench",
+      category: "Full-Stack PWA & Serverless",
+      description: "An academic Community Engagement Project (CEP) and interactive reasoning workbench designed to cultivate rigorous prompt engineering methodology among students. Features multi-model edge failover (Gemini 3.5-Lite / 3.6-Flash / 3.7-Flash) via Cloudflare Workers, Socratic 6-point prompt diagnostics, active session memory persistence, and PWA offline caching.",
+      techStack: [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Cloudflare Workers",
+        "Google Gemini API",
+        "Firebase Firestore",
+        "PWA"
+      ],
+      githubUrl: "https://github.com/Naseem2917/PromptWise",
+      demoUrl: "https://promptwise.naseem2917.workers.dev/",
+      demoLabel: "Live Application",
+      image: "images/PromptWise.png",
+      featured: true,
+      highlights: [
+        "Serverless Edge Gateway with Gemini failover",
+        "Socratic multi-stage clarification loop",
+        "PWA offline caching for static learning resources"
+      ]
+    },
+    {
+      id: "digitalpause",
+      title: "DigitalPause",
+      subtitle: "Mindful Screen Time & Doomscrolling Blocker",
+      category: "Native Android App",
+      description: "A privacy-first, 100% offline Android digital wellbeing application designed to dismantle compulsive doomscrolling. Utilizes Android AccessibilityService to detect and gracefully back out of YouTube Shorts and Instagram Reels loops, backed by low-level UsageEvents stream parsing and 6-digit Master PIN protection without any internet permissions or telemetry.",
+      techStack: [
+        "Kotlin 2.0",
+        "Jetpack Compose",
+        "Material 3",
+        "AccessibilityService",
+        "UsageStatsManager",
+        "StateFlow"
+      ],
+      githubUrl: "https://github.com/Naseem2917/DigitalPause",
+      demoUrl: "https://github.com/Naseem2917/DigitalPause/releases/",
+      demoLabel: "Download APK (v1.0)",
+      image: "images/DigitalPause.jpg",
+      featured: true,
+      highlights: [
+        "100% Offline with zero internet permissions in manifest",
+        "Short-video loop detection with 3-second debounce cooldown",
+        "UsageEvents screen time engine without 24h accumulation bugs"
+      ]
+    },
+    {
       id: "ai-code-typer",
       title: "AI Code Typer",
-      subtitle: "Independent AI Platform",
-      description: "An interactive coding-typing mastery platform with Google Gemini AI practice generation, cloud sync, real-time WPM performance analytics, difficulty levels, achievement badges, and a secure Cloudflare Worker proxy architecture.",
+      subtitle: "Coding Mastery & Performance Analytics",
+      category: "AI Web Application",
+      description: "Interactive programming typing practice platform with dynamic problem generation via Google Gemini API, cloud synchronisation, real-time WPM performance analytics, difficulty tiers, and a secured Cloudflare Worker proxy architecture.",
       techStack: [
         "React",
         "TypeScript",
         "Firebase",
         "Google Gemini API",
-        "Vite",
         "Tailwind CSS",
         "Recharts",
         "Cloudflare Workers"
       ],
       githubUrl: "https://github.com/Naseem2917/ai-code-typer",
       demoUrl: "https://naseem2917.github.io/ai-code-typer/",
-      image: `${import.meta.env.BASE_URL}images/ai-code-typer.jpg`,
-      featured: true
+      demoLabel: "Live App",
+      image: "images/ai-code-typer.png",
+      featured: true,
+      highlights: [
+        "Real-time typing analytics with Recharts graphs",
+        "Edge Cloudflare proxy protecting Gemini API secrets",
+        "Adaptive coding difficulty levels"
+      ]
     },
     {
       id: "smart-complaint-box",
       title: "Smart Complaint Box",
-      subtitle: "AI Management System (Team Lead)",
-      description: "Intelligent grievance management system with AI complaint classification & priority triage, invalid text filtering, petition-style group complaints with supporting signatures, real-time status tracking, and a comprehensive admin analytics dashboard.",
+      subtitle: "AI Grievance Triage System (Team Lead)",
+      category: "Full-Stack System",
+      description: "Intelligent grievance management system built with real-time Firestore listeners, AI-driven complaint classification and priority triage, automated gibberish filtering, group petition support, and an administrative metrics dashboard.",
       techStack: [
         "React 19",
         "TypeScript",
-        "Firebase",
-        "Cloud Firestore",
+        "Firebase Firestore",
         "Google Gemini API",
         "Tailwind CSS",
         "Recharts"
       ],
       githubUrl: "https://github.com/Naseem2917/Smart-Complaint-Box",
       demoUrl: "https://smart-complaint-box-2025.web.app/",
-      image: `${import.meta.env.BASE_URL}images/smart-complaint.jpg`,
-      featured: true
+      demoLabel: "Live Platform",
+      image: "images/smart-complaint.png",
+      featured: true,
+      highlights: [
+        "AI classification & severity priority routing",
+        "Petition-style complaints with multiple student signatures",
+        "Admin analytics dashboard"
+      ]
     },
     {
       id: "whatsapp-clone",
       title: "WhatsApp Clone",
-      subtitle: "Real-Time AI Messaging (Team Lead)",
-      description: "Real-time chat platform with Firestore backend, live typing indicators, Google Gemini AI message rewriting, trip planning, smart reply recommendations, emoji reactions, media sharing, and scheduled messaging.",
+      subtitle: "Real-Time AI Messaging Platform (Team Lead)",
+      category: "Real-Time Chat App",
+      description: "Full-featured real-time messaging application engineered for a 2-day hackathon by a 3-member team. Features instant Cloud Firestore chat synchronisation, typing presence indicators, Google Gemini AI smart replies, and media attachments.",
       techStack: [
         "React",
         "TypeScript",
-        "Firebase",
-        "Cloud Firestore",
+        "Firebase Firestore",
         "Google Gemini API",
         "Tailwind CSS",
         "Vite"
       ],
       githubUrl: "https://github.com/Naseem2917/WhatsApp",
       demoUrl: "https://whatsapp-hackthon.web.app/",
-      image: `${import.meta.env.BASE_URL}images/whatsapp-clone.jpg`,
-      featured: true
+      demoLabel: "Live Web App",
+      image: "images/whatsapp-clone.png",
+      featured: true,
+      highlights: [
+        "Live typing indicators & presence tracking",
+        "Gemini AI message rewriting and smart replies",
+        "Built under 48-hour competitive hackathon conditions"
+      ]
     }
   ],
   experience_and_education: [
@@ -126,24 +217,24 @@ export const portfolioData: PortfolioData = {
       role: "B.Sc. Information Technology",
       organization: "GES Shri Bhausaheb Vartak College (University of Mumbai)",
       period: "2024 - 2027",
-      description: "Currently pursuing Semester 5 (Expected Graduation: 2027). Scored 9.27 SGPA in Semester 4 with a Cumulative CGPA of 9.06 (Grade O). Key coursework: Java, Python, C/C++, Data Structures, DBMS, SQL, Software Engineering.",
+      description: "Third Year (Semester V). Maintained a 9.06 Cumulative CGPA (Grade O) with 9.27 SGPA in Semester IV. Rigorous focus on Computer Networks, Operating Systems, Database Management Systems, Software Engineering, DSA, Java, and Python.",
       badge: "9.06 CGPA (Grade O)"
     },
     {
       type: "leadership",
       role: "Hackathon Team Leader",
-      organization: "Vivek College of Commerce",
+      organization: "Vibe Hackathon — Vivek College of Commerce",
       period: "DEC 2025",
-      description: "Led a 3-member developer team in an intensive 2-day hackathon (19/12/2025), architecting full-stack web application, real-time Firebase backend, and Gemini AI features.",
+      description: "Led a 3-member developer team under high-pressure 48-hour conditions. Architected full-stack React frontend, Cloud Firestore real-time data sync, and Gemini AI integration for a team collaboration platform.",
       badge: "Team Lead"
     },
     {
       type: "leadership",
-      role: "Lead Technical Organizer",
-      organization: "Tech Today (Annual College Fest)",
-      period: "2024 - PRESENT",
-      description: "Served as head organizer managing the IT Quiz and Photography competitions for the college's flagship annual 'Tech Today' tech festival alongside a supporting teammate.",
-      badge: "Fest Lead"
+      role: "IT Quiz Co-coordinator",
+      organization: "Tech Today 2026 (Annual College Fest)",
+      period: "2025 - 2026",
+      description: "Co-coordinated a 3-round technical IT quiz competition for 40 collegiate participants. Designed question sets across networking, computer architecture, and algorithms, and supervised tournament round scoring.",
+      badge: "Technical Lead"
     }
   ]
 };

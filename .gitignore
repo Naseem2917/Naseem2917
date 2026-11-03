@@ -26,3 +26,12 @@ dist-ssr
 
 backup/
 .env
+
+# User private folder (do not push to GitHub)
+/myProject/
+myProject/
+myProject
+
+# Personal Documents & PDFs (do not push to GitHub)
+*.pdf
+public/*.pdf

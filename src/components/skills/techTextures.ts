@@ -7,20 +7,20 @@ export interface TechBadgeConfig {
 }
 
 export const TECH_BADGES: TechBadgeConfig[] = [
-  { name: 'Python', svgPath: `${import.meta.env.BASE_URL}tech/python.svg`, color: '#387eb8' },
-  { name: 'GitHub', svgPath: `${import.meta.env.BASE_URL}tech/github.svg`, color: '#181717' },
-  { name: 'Firebase', svgPath: `${import.meta.env.BASE_URL}tech/firebase.svg`, color: '#f57c00' },
-  { name: 'Java', svgPath: `${import.meta.env.BASE_URL}tech/java.svg`, color: '#e76f00' },
   { name: 'React', svgPath: `${import.meta.env.BASE_URL}tech/react.svg`, color: '#61dafb' },
   { name: 'TypeScript', svgPath: `${import.meta.env.BASE_URL}tech/typescript.svg`, color: '#3178c6' },
-  { name: 'Next.js', svgPath: `${import.meta.env.BASE_URL}tech/nextjs.svg`, color: '#000000' },
-  { name: 'Node.js', svgPath: `${import.meta.env.BASE_URL}tech/nodejs.svg`, color: '#339933' },
   { name: 'Tailwind CSS', svgPath: `${import.meta.env.BASE_URL}tech/tailwind.svg`, color: '#06b6d4' },
-  { name: 'JavaScript', svgPath: `${import.meta.env.BASE_URL}tech/javascript.svg`, color: '#f7df1e' },
-  { name: 'MySQL', svgPath: `${import.meta.env.BASE_URL}tech/mysql.svg`, color: '#00758f' },
-  { name: 'Vite', svgPath: `${import.meta.env.BASE_URL}tech/vite.svg`, color: '#bd34fe' },
-  { name: 'Gemini AI', svgPath: `${import.meta.env.BASE_URL}tech/gemini.svg`, color: '#5b62de' },
-  { name: 'C / C++', svgPath: `${import.meta.env.BASE_URL}tech/cpp.svg`, color: '#00599c' },
+  { name: 'Node.js', svgPath: `${import.meta.env.BASE_URL}tech/nodejs.svg`, color: '#22c55e' },
+  { name: 'Firebase', svgPath: `${import.meta.env.BASE_URL}tech/firebase.svg`, color: '#f59e0b' },
+  { name: 'Python', svgPath: `${import.meta.env.BASE_URL}tech/python.svg`, color: '#38bdf8' },
+  { name: 'JavaScript', svgPath: `${import.meta.env.BASE_URL}tech/javascript.svg`, color: '#facc15' },
+  { name: 'MySQL', svgPath: `${import.meta.env.BASE_URL}tech/mysql.svg`, color: '#0284c7' },
+  { name: 'GitHub', svgPath: `${import.meta.env.BASE_URL}tech/github.svg`, color: '#0f172a' },
+  { name: 'Java', svgPath: `${import.meta.env.BASE_URL}tech/java.svg`, color: '#ea580c' },
+  { name: 'C / C++', svgPath: `${import.meta.env.BASE_URL}tech/cpp.svg`, color: '#2563eb' },
+  { name: 'Gemini AI', svgPath: `${import.meta.env.BASE_URL}tech/gemini.svg`, color: '#0284c7' },
+  { name: 'Vite', svgPath: `${import.meta.env.BASE_URL}tech/vite.svg`, color: '#06b6d4' },
+  { name: 'Next.js', svgPath: `${import.meta.env.BASE_URL}tech/nextjs.svg`, color: '#0f172a' },
 ];
 
 // Creates high-resolution official vector logo textures on both Front (25%) and Back (75%)
@@ -98,6 +98,5 @@ export function createOfficialTechTexture(badge: TechBadgeConfig): THREE.CanvasT
   };
 
   renderFallback();
-
   return texture;
 }

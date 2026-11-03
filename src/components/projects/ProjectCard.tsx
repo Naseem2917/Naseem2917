@@ -10,7 +10,7 @@ interface ProjectCardProps {
 export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
   return (
     <div className="glass-panel rounded-2xl overflow-hidden border-surface-border hover:border-primary/40 transition-all duration-300 flex flex-col group hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10">
-      
+
       {/* Project Image Preview */}
       <div className="relative w-full h-52 sm:h-60 overflow-hidden bg-surface-light border-b border-surface-border">
         <img
@@ -22,7 +22,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
             const target = e.currentTarget;
             if (!target.dataset.tried) {
               target.dataset.tried = 'true';
-              target.src = `images/${project.id === 'ai-code-typer' ? 'ai-code-typer.jpg' : project.id === 'smart-complaint-box' ? 'smart-complaint.jpg' : 'whatsapp-clone.jpg'}`;
+              target.src = `images/${project.id === 'ai-code-typer' ? 'ai-code-typer.png' : project.id === 'smart-complaint-box' ? 'smart-complaint.png' : 'whatsapp-clone.png'}`;
             }
           }}
         />

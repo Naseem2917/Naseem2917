@@ -31,21 +31,21 @@ B.Sc. IT student currently pursuing Semester 5 at GES Shri Bhausaheb Vartak Coll
 - **Description:** Interactive coding-typing platform with Google Gemini AI practice generation, cloud sync, WPM performance analytics, levels, badges, and Cloudflare Worker proxy architecture.
 - **GitHub:** [https://github.com/Naseem2917/ai-code-typer](https://github.com/Naseem2917/ai-code-typer)
 - **Live Demo:** [https://naseem2917.github.io/ai-code-typer/](https://naseem2917.github.io/ai-code-typer/)
-- **Image Asset:** `images/ai-code-typer.jpg`
+- **Image Asset:** `images/ai-code-typer.png`
 
 ### 2. Smart Complaint Box (AI Management System - Team Lead)
 - **Tech Stack:** React 19, TypeScript, Firebase, Firestore, Google Gemini API, Tailwind CSS, Recharts
 - **Description:** AI complaint classification & priority triage, invalid text filter, petition-style group complaints with supporting signatures, real-time tracking & administrative dashboard.
 - **GitHub:** [https://github.com/Naseem2917/Smart-Complaint-Box](https://github.com/Naseem2917/Smart-Complaint-Box)
 - **Live Demo:** [https://smart-complaint-box-2025.web.app/](https://smart-complaint-box-2025.web.app/)
-- **Image Asset:** `images/smart-complaint.jpg`
+- **Image Asset:** `images/smart-complaint.png`
 
 ### 3. WhatsApp Clone (Real-Time AI Messaging - Team Lead)
 - **Tech Stack:** React, TypeScript, Firebase, Firestore, Google Gemini API, Tailwind CSS, Vite
 - **Description:** Real-time messaging with Firestore, typing indicators, Google Gemini AI message rewriting, trip planning, smart replies, message reactions, and scheduled messages.
 - **GitHub:** [https://github.com/Naseem2917/WhatsApp](https://github.com/Naseem2917/WhatsApp)
 - **Live Demo:** [https://whatsapp-hackthon.web.app/](https://whatsapp-hackthon.web.app/)
-- **Image Asset:** `images/whatsapp-clone.jpg`
+- **Image Asset:** `images/whatsapp-clone.png`
 
 ---
 

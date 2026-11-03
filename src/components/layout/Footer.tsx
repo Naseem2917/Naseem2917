@@ -9,42 +9,38 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="border-t border-surface-border bg-surface/60 backdrop-blur-md py-8 relative">
-      <div className="w-full max-w-[1700px] mx-auto px-6 sm:px-12 lg:px-16">
-        
-        {/* Single Cohesive Footer Row */}
+    <footer className="border-t border-slate-200 bg-[#f8fafc] py-10">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           
           {/* Left: Brand Monogram & Copyright */}
-          <div className="flex items-center gap-3.5">
-            <BrandLogo size={36} />
+          <div className="flex items-center gap-3">
+            <BrandLogo size={32} />
             <div className="flex flex-col">
-              <span className="text-sm font-bold text-white tracking-wide">Naseem Khan</span>
-              <span className="text-xs font-mono text-slate-400">
-                © {new Date().getFullYear()} All rights reserved.
+              <span className="text-xs font-bold text-slate-900 tracking-wide">Naseem Khan</span>
+              <span className="text-[11px] font-mono text-slate-500">
+                B.Sc. IT &bull; University of Mumbai &bull; &copy; {new Date().getFullYear()}
               </span>
             </div>
           </div>
 
-          {/* Center: Back to Top Button */}
-          <div className="flex items-center">
-            <button
-              onClick={scrollToTop}
-              className="flex items-center gap-2 px-5 py-2 rounded-full bg-surface-light border border-white/10 hover:border-primary/50 text-slate-300 hover:text-white text-xs font-mono transition-all shadow-md hover:shadow-primary/10 active:scale-95 group"
-              title="Scroll to top of page"
-            >
-              <span>Back to top</span>
-              <ArrowUp className="w-3.5 h-3.5 text-primary group-hover:-translate-y-0.5 transition-transform" />
-            </button>
-          </div>
+          {/* Center: Scroll to Top */}
+          <button
+            onClick={scrollToTop}
+            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-slate-200 hover:border-slate-300 text-slate-700 hover:text-slate-900 text-xs font-mono transition-colors shadow-subtle active:scale-95 group"
+            title="Return to top"
+          >
+            <span>Back to top</span>
+            <ArrowUp className="w-3.5 h-3.5 text-slate-600 group-hover:-translate-y-0.5 transition-transform" />
+          </button>
 
-          {/* Right: Direct Social & Contact Icons */}
+          {/* Right: Direct Links */}
           <div className="flex items-center gap-2">
             <a
               href={portfolioData.personal.github}
               target="_blank"
               rel="noreferrer"
-              className="p-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-surface-light border border-transparent hover:border-white/10 transition-all"
+              className="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 border border-transparent hover:border-slate-200 transition-colors"
               aria-label="GitHub"
               title="GitHub"
             >
@@ -54,7 +50,7 @@ export const Footer: React.FC = () => {
               href={portfolioData.personal.linkedin}
               target="_blank"
               rel="noreferrer"
-              className="p-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-surface-light border border-transparent hover:border-white/10 transition-all"
+              className="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 border border-transparent hover:border-slate-200 transition-colors"
               aria-label="LinkedIn"
               title="LinkedIn"
             >
@@ -62,7 +58,7 @@ export const Footer: React.FC = () => {
             </a>
             <a
               href={`mailto:${portfolioData.personal.email}`}
-              className="p-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-surface-light border border-transparent hover:border-white/10 transition-all"
+              className="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 border border-transparent hover:border-slate-200 transition-colors"
               aria-label="Email"
               title="Email"
             >
@@ -70,7 +66,7 @@ export const Footer: React.FC = () => {
             </a>
             <a
               href={`tel:${portfolioData.personal.phone.replace(/\s+/g, '')}`}
-              className="p-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-surface-light border border-transparent hover:border-white/10 transition-all"
+              className="p-2 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 border border-transparent hover:border-slate-200 transition-colors"
               aria-label="Phone"
               title="Phone"
             >
@@ -79,7 +75,6 @@ export const Footer: React.FC = () => {
           </div>
 
         </div>
-
       </div>
     </footer>
   );

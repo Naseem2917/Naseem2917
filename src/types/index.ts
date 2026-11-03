@@ -6,8 +6,11 @@ export interface Project {
   techStack: string[];
   githubUrl: string;
   demoUrl?: string;
+  demoLabel?: string;
   image: string;
   featured: boolean;
+  category?: string;
+  highlights?: string[];
 }
 
 export interface ExperienceItem {
@@ -35,13 +38,17 @@ export interface PortfolioData {
     location: string;
     github: string;
     linkedin: string;
+    resumeUrl?: string;
+    areasOfInterest: string[];
   };
   about: {
     summary: string;
-    highlights: string[];
+    academicHighlights: string[];
+    strengths: string[];
   };
   skills: {
     frontend: string[];
+    mobile_and_systems: string[];
     backend_and_cloud: string[];
     core_academics: string[];
     tools: string[];
