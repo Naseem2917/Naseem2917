@@ -21,9 +21,9 @@ export const portfolioData: PortfolioData = {
     ]
   },
   about: {
-    summary: "Third-year Bachelor of Science in Information Technology student at University of Mumbai (GES Shri Bhausaheb Vartak College) with a 9.06 CGPA (Grade O) and 9.27 SGPA in Semester 4. Strong academic foundation in Data Structures, Operating Systems, Computer Networks, and DBMS, complemented by hands-on development in React, TypeScript, Cloudflare Workers, Firebase, and native Android (Kotlin & Jetpack Compose). Experienced in hackathon team leadership and collegiate tech festival administration.",
+    summary: "Third-year Bachelor of Science in Information Technology student at University of Mumbai (GES Shri Bhausaheb Vartak College), securing Rank 2 in Semester 5 with a 9.55 SGPI (Grade O, 89.45%) after a 9.06 CGPA across Semesters 1–4. Strong academic foundation in Data Structures, Operating Systems, Computer Networks, DBMS, .NET Core, and Generative AI, complemented by hands-on development in React, TypeScript, Cloudflare Workers, Firebase, and native Android (Kotlin & Jetpack Compose).",
     academicHighlights: [
-      "9.06 Cumulative CGPA (Grade O) | Semester 4 SGPA: 9.27 / 10",
+      "Semester 5 SGPI: 9.55 / 10 (Rank 2, Grade O) | Sem 1–4 CGPA: 9.06",
       "Expected Graduation: 2027 • University of Mumbai",
       "Core Coursework: Computer Networks, DBMS & SQL, Operating Systems, Software Engineering, DSA, Java, Python"
     ],
@@ -187,27 +187,28 @@ export const portfolioData: PortfolioData = {
     },
     {
       id: "whatsapp-clone",
-      title: "WhatsApp Clone",
-      subtitle: "Real-Time AI Messaging Platform (Team Lead)",
+      title: "VibeHack Chat (WhatsApp Clone)",
+      subtitle: "Built as a team project for the Vibe Hackathon",
       category: "Real-Time Chat App",
-      description: "Full-featured real-time messaging application engineered for a 2-day hackathon by a 3-member team. Features instant Cloud Firestore chat synchronisation, typing presence indicators, Google Gemini AI smart replies, and media attachments.",
+      description: "A real-time 1-on-1 and group messaging web application featuring a modern blue UI theme, message reactions, file sharing, scheduled messages, and AI-powered tools (multi-tone message rewrite, conversation summaries, smart replies, and a group trip planner).",
       techStack: [
         "React",
         "TypeScript",
-        "Firebase Firestore",
-        "Google Gemini API",
         "Tailwind CSS",
-        "Vite"
+        "Firebase (Auth, Firestore, Storage)",
+        "Cloudflare Pages",
+        "Cloudflare Workers",
+        "Google Gemini AI"
       ],
       githubUrl: "https://github.com/Naseem2917/WhatsApp",
-      demoUrl: "https://whatsapp-hackthon.web.app/",
+      demoUrl: "https://vibehack-chat.pages.dev/",
       demoLabel: "Live Web App",
-      image: "images/whatsapp-clone.png",
+      image: "images/vibehack-chat.png",
       featured: true,
       highlights: [
-        "Live typing indicators & presence tracking",
-        "Gemini AI message rewriting and smart replies",
-        "Built under 48-hour competitive hackathon conditions"
+        "Real-time 1-on-1 & group messaging with reactions, file sharing & scheduled messages",
+        "AI-powered multi-tone message rewrite, conversation summaries & smart replies",
+        "Built-in AI group trip planner deployed on Cloudflare Pages & Workers"
       ]
     }
   ],
@@ -217,8 +218,8 @@ export const portfolioData: PortfolioData = {
       role: "B.Sc. Information Technology",
       organization: "GES Shri Bhausaheb Vartak College (University of Mumbai)",
       period: "2024 - 2027",
-      description: "Third Year (Semester V). Maintained a 9.06 Cumulative CGPA (Grade O) with 9.27 SGPA in Semester IV. Rigorous focus on Computer Networks, Operating Systems, Database Management Systems, Software Engineering, DSA, Java, and Python.",
-      badge: "9.06 CGPA (Grade O)"
+      description: "Third Year (Semester V Completed — Rank 2 with 9.55 SGPI, Grade O). Maintained a 9.06 CGPA across Semesters 1–4. Rigorous focus on .NET Core & PWA, Generative AI, Full-Stack MERN, Android, Computer Networks, Operating Systems, DBMS, and DSA.",
+      badge: "9.55 SGPI (Rank 2)"
     },
     {
       type: "leadership",

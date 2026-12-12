@@ -1,14 +1,14 @@
 <div align="center">
 
   # 👨‍💻 Hi there, I'm <span style="color: #06b6d4;">Naseem Khan</span> 👋
-  ### Full-Stack Developer • AI Solutions Engineer • B.Sc. IT Scholar (9.06 CGPA)
+  ### Full-Stack &amp; Android Developer • B.Sc. IT (Sem 5 SGPI: 9.55 • Rank 2)
 
   <p align="center">
     Crafting high-performance web applications with modern frontend architectures, scalable cloud backends, and intelligent AI integrations.
   </p>
 
   <p align="center">
-    <a href="https://naseem2917.github.io/Naseem2917/"><img src="https://img.shields.io/badge/🌐_Live_3D_Portfolio-06b6d4?style=for-the-badge&logoColor=white" alt="Live Portfolio" /></a>
+    <a href="https://naseem2917.github.io/Naseem2917/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logoColor=white" alt="Portfolio" /></a>
     <a href="https://github.com/Naseem2917"><img src="https://img.shields.io/badge/GitHub-Naseem2917-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://www.linkedin.com/in/naseem2917/"><img src="https://img.shields.io/badge/LinkedIn-Naseem_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:khannaseem1704@gmail.com"><img src="https://img.shields.io/badge/Email-khannaseem1704%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -22,8 +22,8 @@
 
 - 🎓 **B.Sc. Information Technology (Semester 5)** at **GES Shri Bhausaheb Vartak College (University of Mumbai)**.
 - 🏆 **Academic Distinction**:
-  - **Cumulative CGPA: 9.06 (Grade 'O')**
-  - **Semester 4 SGPA: 9.27 / 10.00** *(Sem 3: 9.00 | Sem 2: 9.09 | Sem 1: 8.90)*
+  - **Semester 5 SGPI: 9.55 / 10.00 (Rank 2 • Grade 'O' • 89.45%)**
+  - **Cumulative CGPA (Sem 1–4): 9.06 (Grade 'O')** *(Sem 4: 9.27 | Sem 3: 9.00 | Sem 2: 9.09 | Sem 1: 8.90)*
 - 🥇 **Hackathon Team Leader**: Led a 3-member engineering team at Vivek College of Commerce Hackathon (DEC 2025) building full-stack real-time AI solutions.
 - 🚀 **Lead Technical Organizer**: Headed the IT Quiz and Photography technical competitions for the annual college tech festival *Tech Today*.
 - 📍 **Location**: Mumbai, Maharashtra, India.
@@ -100,15 +100,15 @@
   </tr>
   <tr>
     <td colspan="2">
-      <h3 align="center"><b>03. WhatsApp Clone</b></h3>
-      <p align="center"><i>Real-Time AI-Assisted Messaging Platform (Team Lead)</i></p>
-      <p>Real-time chat platform with Firestore backend, live typing indicators, Google Gemini AI message rewriting, trip planning recommendations, smart reply suggestions, emoji reactions, media sharing, and scheduled messaging.</p>
+      <h3 align="center"><b>03. VibeHack Chat (WhatsApp Clone)</b></h3>
+      <p align="center"><i>Built as a team project for the Vibe Hackathon</i></p>
+      <p>A real-time 1-on-1 and group messaging web application featuring a modern blue UI theme, message reactions, file sharing, scheduled messages, and AI-powered tools (multi-tone message rewrite, conversation summaries, smart replies, and a group trip planner).</p>
       <p align="center">
-        <b>Tech Stack:</b> React • TypeScript • Firebase • Firestore • Gemini API • Tailwind • Vite
+        <b>Tech Stack:</b> React • TypeScript • Tailwind CSS • Firebase • Cloudflare Pages & Workers • Gemini AI
       </p>
       <p align="center">
         <a href="https://github.com/Naseem2917/WhatsApp"><b>💻 Source Code</b></a> | 
-        <a href="https://whatsapp-hackthon.web.app/"><b>🚀 Live Demo</b></a>
+        <a href="https://vibehack-chat.pages.dev/"><b>🚀 Live Demo</b></a>
       </p>
     </td>
   </tr>

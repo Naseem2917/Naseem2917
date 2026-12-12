@@ -223,7 +223,7 @@ export const ScrollingFeatureShowcase: React.FC<ScrollingStoryProps> = ({
                             target.dataset.triedFallback = "true";
                             if (project.id === "ai-code-typer") target.src = "images/ai-code-typer.png";
                             else if (project.id === "smart-complaint-box") target.src = "images/smart-complaint.png";
-                            else if (project.id === "whatsapp-clone") target.src = "images/whatsapp-clone.png";
+                            else if (project.id === "whatsapp-clone") target.src = "images/vibehack-chat.png";
                             else if (project.id === "promptwise") target.src = "images/PromptWise.png";
                             else if (project.id === "digitalpause") target.src = "images/DigitalPause.jpg";
                           }
@@ -341,7 +341,7 @@ export const ScrollingFeatureShowcase: React.FC<ScrollingStoryProps> = ({
                                 target.dataset.triedFallback = "true";
                                 if (activeProject.id === "ai-code-typer") target.src = "images/ai-code-typer.png";
                                 else if (activeProject.id === "smart-complaint-box") target.src = "images/smart-complaint.png";
-                                else if (activeProject.id === "whatsapp-clone") target.src = "images/whatsapp-clone.png";
+                                else if (activeProject.id === "whatsapp-clone") target.src = "images/vibehack-chat.png";
                                 else if (activeProject.id === "promptwise") target.src = "images/PromptWise.png";
                               }
                             }}

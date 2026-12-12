@@ -99,16 +99,16 @@ export const About: React.FC = () => {
 
               <div className="space-y-4">
                 <div className="flex items-baseline justify-between pb-3 border-b border-slate-100">
-                  <span className="text-sm text-slate-600">Cumulative CGPA (Sem 1–4)</span>
-                  <span className="text-2xl font-bold font-display text-slate-900">9.06 <span className="text-xs font-normal text-slate-400">/ 10</span></span>
+                  <span className="text-sm text-slate-600">Semester V SGPI (Rank 2)</span>
+                  <span className="text-2xl font-bold font-display text-slate-900">9.55 <span className="text-xs font-normal text-slate-400">/ 10</span></span>
                 </div>
                 <div className="flex items-baseline justify-between pb-3 border-b border-slate-100">
-                  <span className="text-sm text-slate-600">Semester IV SGPA</span>
-                  <span className="text-xl font-bold font-display text-slate-900">9.27 <span className="text-xs font-normal text-slate-400">/ 10</span></span>
+                  <span className="text-sm text-slate-600">Cumulative CGPA (Sem 1–4)</span>
+                  <span className="text-xl font-bold font-display text-slate-900">9.06 <span className="text-xs font-normal text-slate-400">/ 10</span></span>
                 </div>
                 <div className="flex items-baseline justify-between">
                   <span className="text-sm text-slate-600">Current Academic Standing</span>
-                  <span className="text-sm font-mono text-slate-800 font-medium">Semester V Active</span>
+                  <span className="text-sm font-mono text-slate-800 font-medium">Semester V Completed (Grade 'O')</span>
                 </div>
               </div>
             </div>
