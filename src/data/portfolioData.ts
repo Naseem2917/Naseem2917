@@ -110,31 +110,6 @@ export const portfolioData: PortfolioData = {
       ]
     },
     {
-      id: "digitalpause",
-      title: "DigitalPause",
-      subtitle: "Mindful Screen Time & Doomscrolling Blocker",
-      category: "Native Android App",
-      description: "A privacy-first, 100% offline Android digital wellbeing application designed to dismantle compulsive doomscrolling. Utilizes Android AccessibilityService to detect and gracefully back out of YouTube Shorts and Instagram Reels loops, backed by low-level UsageEvents stream parsing and 6-digit Master PIN protection without any internet permissions or telemetry.",
-      techStack: [
-        "Kotlin 2.0",
-        "Jetpack Compose",
-        "Material 3",
-        "AccessibilityService",
-        "UsageStatsManager",
-        "StateFlow"
-      ],
-      githubUrl: "https://github.com/Naseem2917/DigitalPause",
-      demoUrl: "https://github.com/Naseem2917/DigitalPause/releases/",
-      demoLabel: "Download APK (v1.0)",
-      image: "images/DigitalPause.jpg",
-      featured: true,
-      highlights: [
-        "100% Offline with zero internet permissions in manifest",
-        "Short-video loop detection with 3-second debounce cooldown",
-        "UsageEvents screen time engine without 24h accumulation bugs"
-      ]
-    },
-    {
       id: "ai-code-typer",
       title: "AI Code Typer",
       subtitle: "Coding Mastery & Performance Analytics",
@@ -209,6 +184,31 @@ export const portfolioData: PortfolioData = {
         "Real-time 1-on-1 & group messaging with reactions, file sharing & scheduled messages",
         "AI-powered multi-tone message rewrite, conversation summaries & smart replies",
         "Built-in AI group trip planner deployed on Cloudflare Pages & Workers"
+      ]
+    },
+    {
+      id: "digitalpause",
+      title: "DigitalPause",
+      subtitle: "Mindful Screen Time & Doomscrolling Blocker",
+      category: "Native Android App",
+      description: "A privacy-first, 100% offline Android digital wellbeing application designed to dismantle compulsive doomscrolling. Utilizes Android AccessibilityService to detect and gracefully back out of YouTube Shorts and Instagram Reels loops, backed by low-level UsageEvents stream parsing and 6-digit Master PIN protection without any internet permissions or telemetry.",
+      techStack: [
+        "Kotlin 2.0",
+        "Jetpack Compose",
+        "Material 3",
+        "AccessibilityService",
+        "UsageStatsManager",
+        "StateFlow"
+      ],
+      githubUrl: "https://github.com/Naseem2917/DigitalPause",
+      demoUrl: "https://github.com/Naseem2917/DigitalPause/releases/",
+      demoLabel: "Download APK (v1.0)",
+      image: "images/DigitalPause.jpg",
+      featured: true,
+      highlights: [
+        "100% Offline with zero internet permissions in manifest",
+        "Short-video loop detection with 3-second debounce cooldown",
+        "UsageEvents screen time engine without 24h accumulation bugs"
       ]
     }
   ],
