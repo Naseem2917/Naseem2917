@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Github,
@@ -38,6 +38,18 @@ export const ScrollingFeatureShowcase: React.FC<ScrollingStoryProps> = ({
   const activeProject = projects[activeProjectIndex] || projects[0];
 
   const projectStoryRefs = useRef<(HTMLDivElement | null)[]>([]);
+
+  // Preload and decode all project images in the background so scroll transitions have zero network lag
+  useEffect(() => {
+    projects.forEach((project) => {
+      if (!project.image) return;
+      const img = new Image();
+      img.src = project.image;
+      if (typeof img.decode === "function") {
+        img.decode().catch(() => {});
+      }
+    });
+  }, [projects]);
 
   const scrollToStory = (index: number) => {
     const el = projectStoryRefs.current[index];

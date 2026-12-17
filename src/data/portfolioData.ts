@@ -4,7 +4,7 @@ export const portfolioData: PortfolioData = {
   personal: {
     name: "Naseem Khan",
     title: "Software Developer — Full-Stack & Android",
-    tagline: "Third-year B.Sc. IT student (9.06 CGPA) engineering modern full-stack web applications, Android digital utilities, and serverless AI integrations.",
+    tagline: "Third-year B.Sc. IT student (9.16 CGPA) engineering modern full-stack web applications, Android digital utilities, and serverless AI integrations.",
     email: "khannaseem1704@gmail.com",
     phone: "+91 8169045425",
     location: "Mumbai, Maharashtra, India",
@@ -21,9 +21,9 @@ export const portfolioData: PortfolioData = {
     ]
   },
   about: {
-    summary: "Third-year Bachelor of Science in Information Technology student at University of Mumbai (GES Shri Bhausaheb Vartak College), securing Rank 2 in Semester 5 with a 9.55 SGPI (Grade O, 89.45%) after a 9.06 CGPA across Semesters 1–4. Strong academic foundation in Data Structures, Operating Systems, Computer Networks, DBMS, .NET Core, and Generative AI, complemented by hands-on development in React, TypeScript, Cloudflare Workers, Firebase, and native Android (Kotlin & Jetpack Compose).",
+    summary: "Third-year Bachelor of Science in Information Technology student at University of Mumbai (GES Shri Bhausaheb Vartak College) with a 9.16 Cumulative CGPA (Grade O) across Semesters 1–5 and 9.55 SGPI in Semester 5. Strong academic foundation in Data Structures, Operating Systems, Computer Networks, DBMS, .NET Core, and Generative AI, complemented by hands-on development in React, TypeScript, Cloudflare Workers, Firebase, and native Android (Kotlin & Jetpack Compose).",
     academicHighlights: [
-      "Semester 5 SGPI: 9.55 / 10 (Rank 2, Grade O) | Sem 1–4 CGPA: 9.06",
+      "9.16 Cumulative CGPA (Sem 1–5, Grade O) | Semester 5 SGPI: 9.55 / 10",
       "Expected Graduation: 2027 • University of Mumbai",
       "Core Coursework: Computer Networks, DBMS & SQL, Operating Systems, Software Engineering, DSA, Java, Python"
     ],
@@ -218,8 +218,8 @@ export const portfolioData: PortfolioData = {
       role: "B.Sc. Information Technology",
       organization: "GES Shri Bhausaheb Vartak College (University of Mumbai)",
       period: "2024 - 2027",
-      description: "Third Year (Semester V Completed — Rank 2 with 9.55 SGPI, Grade O). Maintained a 9.06 CGPA across Semesters 1–4. Rigorous focus on .NET Core & PWA, Generative AI, Full-Stack MERN, Android, Computer Networks, Operating Systems, DBMS, and DSA.",
-      badge: "9.55 SGPI (Rank 2)"
+      description: "Third Year (Semester V Completed — 9.16 Cumulative CGPA across Semesters 1–5, Grade O; 9.55 SGPI in Semester V). Rigorous focus on .NET Core & PWA, Generative AI, Full-Stack MERN, Android, Computer Networks, Operating Systems, DBMS, and DSA.",
+      badge: "9.16 CGPA (Grade O)"
     },
     {
       type: "leadership",

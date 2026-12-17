@@ -1,7 +1,7 @@
 <div align="center">
 
   # 👨‍💻 Hi there, I'm <span style="color: #06b6d4;">Naseem Khan</span> 👋
-  ### Full-Stack &amp; Android Developer • B.Sc. IT (Sem 5 SGPI: 9.55 • Rank 2)
+  ### Full-Stack &amp; Android Developer • B.Sc. IT (9.16 CGPA)
 
   <p align="center">
     Crafting high-performance web applications with modern frontend architectures, scalable cloud backends, and intelligent AI integrations.
@@ -22,8 +22,8 @@
 
 - 🎓 **B.Sc. Information Technology (Semester 5)** at **GES Shri Bhausaheb Vartak College (University of Mumbai)**.
 - 🏆 **Academic Distinction**:
-  - **Semester 5 SGPI: 9.55 / 10.00 (Rank 2 • Grade 'O' • 89.45%)**
-  - **Cumulative CGPA (Sem 1–4): 9.06 (Grade 'O')** *(Sem 4: 9.27 | Sem 3: 9.00 | Sem 2: 9.09 | Sem 1: 8.90)*
+  - **Cumulative CGPA (Sem 1–5): 9.16 / 10.00 (Grade 'O')**
+  - **Semester 5 SGPI: 9.55 / 10.00 (89.45%)** *(Sem 4: 9.27 | Sem 3: 9.00 | Sem 2: 9.09 | Sem 1: 8.90)*
 - 🥇 **Hackathon Team Leader**: Led a 3-member engineering team at Vivek College of Commerce Hackathon (DEC 2025) building full-stack real-time AI solutions.
 - 🚀 **Lead Technical Organizer**: Headed the IT Quiz and Photography technical competitions for the annual college tech festival *Tech Today*.
 - 📍 **Location**: Mumbai, Maharashtra, India.
